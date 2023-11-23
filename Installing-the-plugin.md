@@ -1,0 +1,4 @@
+# Installing the plugin
+Firstly, you must install the plugin in your machine and let Blender recognize it as a plugin. In order to do that, first ensure that you have a valid installation of Blender. If you haven't done that yet, you can download the latest version of Blender [here](https://www.blender.org)
+
+In order to install the plugin, you first need to clone this repository. Then, you can install the plugin by copying the `io_nori` folder into your addons folder inside the Blender folder. Finally, open Blender, go to Edit -> Preferences -> Add-ons, and enable "Export Nori scenes format.". Then, you can export your scene from File -> Export -> Export Nori scenes... .
