@@ -72,7 +72,7 @@ Now, assuming you execute Nori with the command `./build/nori`, you just have to
   <p>Blender result.</p>
 </div>
 <div align="center">
-  <img width="200" src="https://github.com/ZenithGD/BlenderNoriPlugin/assets/37598162/0d4722da-d91b-40d7-8fbe-3f66c9af560e">
+  <img width="200" src="https://github.com/ZenithGD/BlenderNoriPlugin/assets/37598162/b08b1b2b-9779-4480-ba21-511381b17ef4">
   <p>Render done with Nori.</p>
 </div>
 
